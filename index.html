@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#243d63">
+<title>Yaru Gu | Robotics Software and Systems</title>
+<meta name="description" content="Yaru Gu's robotics portfolio: motion planning, distributed control, physical robot integration and learning-assisted state estimation.">
+<meta property="og:title" content="Yaru Gu | Robotics Software and Systems">
+<meta property="og:description" content="Selected engineering projects in motion planning, distributed robot control and state estimation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yaru-gu.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+ <nav class="nav shell" aria-label="Main navigation">
+  <a class="brand" href="#top" aria-label="Yaru Gu home"><span>Yaru Gu</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <div class="nav-links" id="nav-links">
+   <a href="#work">Selected work</a><a href="#about">About</a><a href="#publications">Publications</a>
+   <a class="nav-contact" href="mailto:yarug@mun.ca">Get in touch</a>
+  </div>
+ </nav>
+</header>
+<main id="main">
+ <section class="hero shell" id="top" aria-labelledby="hero-title">
+  <div class="hero-copy">
+   <p class="eyebrow">Robotics software &amp; research</p>
+   <h1 id="hero-title">Yaru Gu</h1>
+   <p class="hero-subtitle">Motion planning, control<br> and state estimation.</p>
+   <p class="hero-description">I develop robotics software and integrate it with physical systems. My doctoral work connects kinematics, distributed controllers and learned estimation with experiments on real robots.</p>
+   <p class="hero-meta">PhD candidate · Memorial University of Newfoundland<br> Expected completion December 2026</p>
+  </div>
+  <figure class="hero-visual">
+   <div class="hero-visual-top"><span class="mini-label">From individual modules to a coordinated robot</span><span class="outline-tag">BiQuad</span></div>
+   <img class="hero-robot" src="assets/biquad-design.webp" alt="CAD designs of a BiQuad bipedal module and the quadruped assembled from four modules" width="960" height="504" fetchpriority="high">
+   <figcaption><span>Modular biped–quadruped system</span><span>Mechanical design · distributed control</span></figcaption>
+  </figure>
+ </section>
+ <div class="capability-band">
+  <div class="shell capability-list"><span>Planning &amp; kinematics</span><span>Embedded coordination</span><span>Learning-assisted estimation</span></div>
+ </div>
+ <section class="work-section shell" id="work" aria-labelledby="work-title">
+  <div class="section-heading work-heading"><h2 id="work-title">Selected work</h2></div>
+  <div class="project-grid">
+   <article class="project-card feature-card">
+    <div class="project-image planning-image"><img src="assets/planning.webp" alt="Physical quadruped traversing outdoor gravel and slate in motion-planning experiments" width="1342" height="880" loading="lazy"><span class="image-caption">Physical quadruped experiments</span></div>
+    <div class="project-copy"><div class="project-meta"><span>Motion planning</span><span>2021–2022</span></div><h3>Workspace-based<br> motion planning</h3><p>Body poses and footholds planned under kinematic reachability and static-stability constraints, integrated with terrain mapping and multisensor estimation.</p><div class="tags"><span>Python</span><span>ROS</span><span>Gazebo</span><span>Depth + IMU + LiDAR</span></div><div class="project-bottom"><span class="validation">Simulation &amp; physical validation</span><button class="text-button" data-project="planning" type="button">View project</button></div></div>
+   </article>
+   <article class="project-card">
+    <div class="project-image"><img src="assets/biquad-tests.webp" alt="BiQuad quadrupedal prototype tested on horizontal and inclined ferromagnetic surfaces and on ordinary floor surfaces" width="974" height="648" loading="lazy"><span class="image-caption">BiQuad research prototype</span></div>
+    <div class="project-copy"><div class="project-meta"><span>Robot systems &amp; control</span><span>2019–2026</span></div><h3>BiQuad modular<br> robot systems</h3><p>Four independently mobile modules with a shared control architecture, coordinated as a manually assembled quadruped.</p><div class="tags"><span>C++ / ROS</span><span>Raspberry Pi</span><span>ESP32 / UART</span></div><div class="project-bottom"><span class="validation">Physical prototype</span><button class="text-button" data-project="biquad" type="button">View project</button></div></div>
+   </article>
+   <article class="project-card">
+    <div class="project-image"><img src="assets/go1-photo.webp" alt="Unitree Go1 in the Vicon-equipped laboratory used for physical leg-odometry experiments" width="1050" height="600" loading="lazy"><span class="image-caption">Unitree Go1 · laboratory evaluation</span></div>
+    <div class="project-copy"><div class="project-meta"><span>Learning &amp; sensor fusion</span><span>2023–2024</span></div><h3>Learning-enhanced<br> leg odometry</h3><p>LSTM contact-bias compensation integrated with Kalman-filter leg odometry, followed by real-data retraining and physical Go1 evaluation.</p><div class="tags"><span>C++ / ROS</span><span>TensorFlow</span><span>LSTM</span><span>Vicon</span></div><div class="project-bottom"><span class="validation">Simulation &amp; physical validation</span><button class="text-button" data-project="go1" type="button">View project</button></div></div>
+   </article>
+   <article class="project-card dfio-card">
+    <div class="dfio-preview"><img src="assets/papers/dfio-architecture.webp?v=4" alt="DFIO paper architecture: raw IMU measurements feed analytical ESKF propagation and IncNet, followed by a differentiable measurement update" width="718" height="329" loading="lazy"><span class="image-caption">DFIO · original paper architecture</span></div>
+    <div class="project-copy"><div class="project-meta"><span>Inertial state estimation</span><span>2024–2026</span></div><h3>Differentiable filtering<br> for inertial odometry</h3><p>Learned displacement and uncertainty refined through filter updates, with evaluation on held-out pedestrian trajectories.</p><div class="tags"><span>Python</span><span>PyTorch</span><span>ESKF</span><span>Self-attention</span></div><div class="project-bottom"><span class="validation">Offline dataset evaluation</span><button class="text-button" data-project="dfio" type="button">View project</button></div></div>
+   </article>
+  </div>
+ </section>
+ <section class="about-section" id="about" aria-labelledby="about-title"><div class="shell about-grid">
+  <div><p class="eyebrow">About me</p><h2 id="about-title">Robotics across software,<br> sensing and hardware.</h2><p>I am a PhD candidate in Mechanical and Mechatronics Engineering at Memorial University of Newfoundland. My work involves motion planning, distributed robot control, physical platform integration and learning-assisted state estimation.</p><p>I enjoy taking an algorithm through implementation, integration and experimental evaluation—understanding both the model and the system it runs on.</p><a class="inline-link" href="assets/Yaru_Gu_Robotics_Portfolio.pdf?v=4" download>Read the engineering portfolio</a></div>
+  <div class="about-details"><div class="detail-row"><span>Doctoral research</span><div>Memorial University of Newfoundland<small>September 2019–present · Expected completion December 2026</small></div></div><div class="detail-row"><span>Education</span><div>BEng, Traffic &amp; Transportation Engineering<small>Central South University · 2017</small></div></div><div class="detail-row"><span>Languages</span><div>Chinese and English</div></div><div class="detail-row"><span>Recognition</span><div>Research Mobilization Fellowship, 2026<small>Fellow of the School of Graduate Studies, 2024</small></div></div><div class="skills"><span class="mini-label">Tools I work with</span><p>C++ · Python · ROS · Gazebo · PyTorch · TensorFlow · Raspberry Pi 4 · ESP32 · Dynamixel · Vicon</p></div></div>
+ </div></section>
+ <section class="publications-section shell" id="publications" aria-labelledby="pub-title"><div class="section-heading"><div><p class="eyebrow">Research outputs</p><h2 id="pub-title">Publications &amp; manuscripts.</h2></div></div>
+  <div class="publication-list">
+   <article class="publication"><span class="publication-year">2024</span><div><span class="publication-status">Published · IEEE Transactions on Industrial Electronics</span><h3><a href="https://doi.org/10.1109/TIE.2023.3329255" target="_blank" rel="noopener noreferrer">Workspace-Based Motion Planning for Quadrupedal Robots on Rough Terrain</a></h3><p>Yaru Gu and Ting Zou · 71(8), 9202–9211</p></div><a class="paper-link" href="https://doi.org/10.1109/TIE.2023.3329255" target="_blank" rel="noopener noreferrer" aria-label="Open motion-planning paper">Paper</a></article>
+   <article class="publication"><span class="publication-year">2024</span><div><span class="publication-status">Published · IEEE/RSJ IROS</span><h3><a href="https://doi.org/10.1109/IROS58592.2024.10802731" target="_blank" rel="noopener noreferrer">Enhancing Leg Odometry in Legged Robots with Learned Contact Bias: An LSTM Recurrent Neural Network Approach</a></h3><p>Yaru Gu, Ze Liu and Ting Zou · 6832–6839</p></div><a class="paper-link" href="https://doi.org/10.1109/IROS58592.2024.10802731" target="_blank" rel="noopener noreferrer" aria-label="Open leg-odometry paper">Paper</a></article>
+   <article class="publication manuscript"><span class="publication-year">2026</span><div><span class="publication-status">Under review</span><h3>Differentiable Filtering for Inertial Odometry</h3><p>Yaru Gu and Ting Zou</p></div></article>
+   <article class="publication manuscript"><span class="publication-year">Ongoing</span><div><span class="publication-status">In preparation</span><h3>A Modular Bipedal-Quadrupedal Reconfigurable Legged Climbing Robot System for Adaptive Inspection</h3><p>Yaru Gu, Juan Sebastian Garcia and Ting Zou</p></div></article>
+  </div>
+ </section>
+ <section class="contact-section"><div class="shell contact-inner"><div><p class="eyebrow">Get in touch</p><h2>Discuss a robotics role<br> or research collaboration.</h2></div><div><a class="contact-email" href="mailto:yarug@mun.ca">yarug@mun.ca</a><p>Chinese and English</p><a class="button light" href="assets/Yaru_Gu_Robotics_Portfolio.pdf?v=4" download>Download portfolio PDF</a></div></div></section>
+</main>
+<footer class="site-footer shell"><a class="brand" href="#top">Yaru Gu</a><p>Robotics software, motion planning and state estimation.</p><span>© 2026 Yaru Gu</span></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Close project details">Close <span aria-hidden="true">×</span></button><div id="dialog-content"></div></div></dialog>
+</body></html>
